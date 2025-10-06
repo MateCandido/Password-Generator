@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/scripts.js" defer></script>
+</head>
+
+<body>
+    <div id="register-container">
+        <div id="register-banner">
+            <div id="banner-layer">
+                <h1>Welcome</h1>
+            </div>
+        </div>
+        <div id="register-form">
+            <h2>Create your account</h2>
+            <p>Register to use all the system's features</p>
+            <div class="form-control">
+                <label for="name">Name:</label>
+                <input type="text" name="name" id="name" placeholder="Enter your name">
+            </div>
+            <div class="form-control">
+                <label for="email">E-mail:</label>
+                <input type="email" name="email" id="email" placeholder="Enter your e-mail">
+            </div>
+            <div class="form-control">
+                <label for="password">Password:</label>
+                <input type="password" name="password" id="password" placeholder="Enter your password">
+            </div>
+            <p>Do you need help generating a secure password? <span id="generate-password">Click Here</span></p>
+            <div id="generate-options" class="hide">
+                <p>Customize your password:</p>
+                <div class="form-control">
+                    <label for="length">Length:</label>
+                    <input type="number" id="length" name="length" value="12" min="4" max="30">
+                </div>
+                <div class="form-control">
+                    <label for="letters">Include Uppercase</label>
+                    <input type="checkbox" id="letters" name="letters" checked>
+                </div>
+                <div class="form-control">
+                    <label for="numbers">Include Numbers</label>
+                    <input type="checkbox" id="numbers" name="numbers" checked>
+                </div>
+                <div class="form-control">
+                    <label for="symbols">Include Symbols</label>
+                    <input type="checkbox" id="symbols" name="symbols" checked>
+                </div>
+                <button id="generate-password-button">Generate Password</button>
+            </div>
+            <div id="generated-password">
+                <p>Here is your password:</p>
+                <h4></h4>
+                <button id="copy-password">Copy</button>
+            </div>
+            <div class="form-control">
+                <label for="confirmpassword">Confirm password:</label>
+                <input type="password" name="confirmpassword" id="confirmpassword" placeholder="Confirm password">
+            </div>
+            <input type="submit" value="Register">
+        </div>
+    </div>
+</body>
+
+</html>
